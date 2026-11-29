@@ -21,7 +21,7 @@
     "cli": "node ./bin/py2pdf-idle.mjs"
   },
   "dependencies": {
-    "next": "14.2.3",
+    "next": "16.4.6",
     "react": "^19",
     "react-dom": "^18",
     "@vercel/analytics": "^1.3.1",
