@@ -246,6 +246,7 @@ export default function Home() {
         <title>py2pdf — Python to PDF with IDLE colours</title>
         <meta name="description" content="Convert Python source files to beautifully formatted PDFs with authentic IDLE syntax highlighting." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="canonical" href="https://py2pdf.kayanshah.com/" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
